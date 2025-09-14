@@ -1,0 +1,73 @@
+body{
+    margin: 0;
+    background-color: #d4d4d4;
+    font-family: sans-serif;
+}
+.top{
+    height: 50px;
+    background-color: #e2dada;
+    display: flex;
+    align-items: center;
+    padding: 12px;
+}
+.top .logo{
+    width: 80px;
+    height: 50px;
+    background-color: #c23131;
+    font-size: 14px;
+    display: top;
+    align-items: top;
+    justify-content: top;
+}
+.navegador{
+    background-color: #494848;
+    padding: 12px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 12px;
+}
+.navegador .item{
+    height: 100px;
+    background-color:#d4d4d4;
+   
+
+}
+.principal{
+    background-color: #9f2828;
+    padding: 25px;
+    display: flex;
+    justify-content: space-around;
+}
+.principal .tarjeta{
+    width: 250px;
+    height: 150px;
+    background-color: #f2f0f0;
+    border: 2px white white;
+   
+}
+.medio{
+    background-color: #3f3f3f;
+    padding: 12px;
+    display: flex;
+    justify-content: flex-end;
+}
+.medio .pequeno{
+    width: 80px;
+    height: 48px;
+    background-color: #d4d4d4;
+    border: 2px;
+}
+
+
+.abajo{
+    height: 280px;
+    background-color: #9b5252;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.abajo .boton{
+    width: 80px;
+    height: 60px;
+    background-color: #e8e0e0;
+}
